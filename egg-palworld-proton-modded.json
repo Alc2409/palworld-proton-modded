@@ -19,7 +19,7 @@
     },
     "file_denylist": [],
     "startup_commands": {
-        "Default": "./PalworldServerConfigParser; mkdir -p Pal/Saved/Config/WindowsServer && echo -e \"[/Script/OnlineSubsystemUtils.IpNetDriver]\\nNetServerMaxTickRate=60\\nLanServerMaxTickRate=60\\n\\n[/Script/Engine.Engine]\\nNetClientTicksPerSecond=60\\n\\n[/Script/Engine.GarbageCollectionSettings]\\ngc.TimeBetweenPurgingPendingKillObjects=30\\ngc.NumRetriesBeforeForcingGC=2\\ngc.MinFlushTime=1.0\" > Pal/Saved/Config/WindowsServer/Engine.ini; export RESTAPI_PORT={{REST_API_PORT}} ADMIN_PASSWORD={{ADMIN_PASSWORD}} WINEDLLOVERRIDES=\"dwmapi=n,b\"; (while read cmd; do ./palcon \"$cmd\"; done) < /dev/stdin & cd /home/container/Pal/Binaries/Win64 && proton run ./PalServer-Win64-Shipping.exe -publiclobby -useperfthreads -NoAsyncLoadingThread -UseMultithreadForDS -port={{SERVER_PORT}} -publicport={{SERVER_PORT}} -servername=\"{{SERVER_NAME}}\" -players={{MAX_PLAYERS}} $(if [ -n \"$SERVER_PASSWORD\" ]; then echo \"-serverpassword=\\\"${SERVER_PASSWORD}\\\"\"; fi) -adminpassword=\"{{ADMIN_PASSWORD}}\" -rcon -enable-gamedata-api"
+        "Default": "./PalworldServerConfigParser; mkdir -p Pal/Saved/Config/WindowsServer && echo -e \"[/Script/OnlineSubsystemUtils.IpNetDriver]\\nNetServerMaxTickRate={{NETWORK_TICK_RATE}}\\nLanServerMaxTickRate={{NETWORK_TICK_RATE}}\\n\\n[/Script/Engine.Engine]\\nNetClientTicksPerSecond={{NETWORK_TICK_RATE}}\\n\\n[/Script/Engine.GarbageCollectionSettings]\\ngc.TimeBetweenPurgingPendingKillObjects=30\\ngc.NumRetriesBeforeForcingGC=2\\ngc.MinFlushTime=1.0\" > Pal/Saved/Config/WindowsServer/Engine.ini; export RESTAPI_PORT={{REST_API_PORT}} ADMIN_PASSWORD={{ADMIN_PASSWORD}} WINEDLLOVERRIDES=\"dwmapi=n,b\"; (while read cmd; do ./palcon \"$cmd\"; done) < /dev/stdin & cd /home/container/Pal/Binaries/Win64 && proton run ./PalServer-Win64-Shipping.exe -publiclobby -useperfthreads -NoAsyncLoadingThread -UseMultithreadForDS -port={{SERVER_PORT}} -publicport={{SERVER_PORT}} -servername=\"{{SERVER_NAME}}\" -players={{MAX_PLAYERS}} $(if [ -n \"$SERVER_PASSWORD\" ]; then echo \"-serverpassword=\\\"${SERVER_PASSWORD}\\\"\"; fi) -adminpassword=\"{{ADMIN_PASSWORD}}\" -rcon -enable-gamedata-api"
     },
     "config": {
         "files": "{}",
@@ -1198,6 +1198,19 @@
                 "between:10,1440"
             ],
             "sort": 27
+        },
+        {
+            "name": "[ Performance ] Network Tick Rate",
+            "description": "Seletor de atualização de rede. 30 é mais leve e recomendado para estabilidade; 60 atualiza com mais frequência e pode consumir mais CPU e rede.",
+            "env_variable": "NETWORK_TICK_RATE",
+            "default_value": "30",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": [
+                "required",
+                "in:30,60"
+            ],
+            "sort": 100
         }
     ]
 }
