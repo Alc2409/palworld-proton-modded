@@ -28,3 +28,7 @@ O PalDefender permanece desativado por padrão, pois o projeto informa suporte p
 Defina uma senha administrativa própria no painel antes de colocar o servidor em produção. A senha inicial presente no arquivo é apenas uma senha intermediária de instalação e fica visível publicamente.
 
 Autor: `Alc2409`
+
+## Console
+
+Ao iniciar, o egg mostra um resumo colorido das principais variáveis carregadas: nome do servidor, jogadores, tick de rede, dificuldade, penalidade de morte, auto-save, REST API e RCON. As mensagens do Proton e do servidor continuam no formato normal. O console precisa aceitar códigos ANSI para exibir as cores; quando não aceitar, elas podem aparecer como texto ou sem cor.
