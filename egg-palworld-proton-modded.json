@@ -75,6 +75,20 @@
             "sort": 88
         },
         {
+            "name": "REST API Host",
+            "description": "Optional hostname or IP reachable from Pelican. Leave blank to use the server allocation.",
+            "env_variable": "REST_API_HOST",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": [
+                "nullable",
+                "string",
+                "max:255"
+            ],
+            "sort": 89
+        },
+        {
             "name": "Windows Install",
             "description": "Do not edit.",
             "env_variable": "WINDOWS_INSTALL",
