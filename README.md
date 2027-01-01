@@ -17,6 +17,23 @@ Importe [`egg-palworld-proton-modded.json`](./egg-palworld-proton-modded.json) n
 - Habilita a Game Data API.
 - Instala componentes de modding usados pelo ambiente Proton.
 
+## Crossplay Platforms
+
+A variável **[ Server ] Crossplay Platforms** (`CROSSPLAY_PLATFORMS`) controla quais plataformas podem entrar no servidor. Ela é aplicada ao `CrossplayPlatforms` do `PalWorldSettings.ini` pelo `PalworldServerConfigParser` a cada inicialização.
+
+- Padrão: `Steam,Xbox,PS5,Mac` (todas as plataformas).
+- Somente PC Steam: `Steam`.
+- Somente PC (Steam + Mac): `Steam,Mac`.
+- Somente consoles: `Xbox,PS5`.
+
+Valores válidos: `Steam`, `Xbox`, `PS5` e `Mac`, separados por vírgula e sem espaços ou parênteses. Plataformas fora da lista recebem erro de conexão ao tentar entrar. Alterações exigem reiniciar o servidor.
+
+Observações:
+
+- Jogadores de Xbox e PS5 não têm campo de IP direto: eles encontram o servidor apenas pela lista de comunidade do jogo, buscando pelo nome exato. Este egg já inicia com `-publiclobby`, então o servidor aparece nessa lista.
+- PC via Microsoft Store/Game Pass segue a mesma regra da plataforma `Xbox`.
+- Servidores com mods de cliente/UE4SS geralmente são incompatíveis com jogadores de console; nesse caso, restrinja para `Steam` (e `Mac`, se aplicável).
+
 ## Compatibilidade
 
 Este egg depende da imagem `ghcr.io/parkervcp/steamcmd:proton` e foi criado para Proton. Não é destinado a servidor Linux nativo nem a servidor Windows executado diretamente sem Proton.

@@ -856,6 +856,21 @@
             "sort": 7
         },
         {
+            "name": "[ Server ] Crossplay Platforms",
+            "description": "Platforms allowed to connect, separated by commas. Valid values: Steam, Xbox, PS5, Mac. Examples: Steam,Xbox,PS5,Mac (all) or Steam (PC only).",
+            "env_variable": "CROSSPLAY_PLATFORMS",
+            "default_value": "Steam,Xbox,PS5,Mac",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": [
+                "required",
+                "string",
+                "max:32",
+                "regex:/^(Steam|Xbox|PS5|Mac)(,(Steam|Xbox|PS5|Mac))*$/"
+            ],
+            "sort": 89
+        },
+        {
             "name": "[ Server ] Show Join/Leave Message",
             "description": "Shows messages in chat when players join or disconnect.",
             "env_variable": "IS_SHOW_JOIN_LEFT_MESSAGE",
