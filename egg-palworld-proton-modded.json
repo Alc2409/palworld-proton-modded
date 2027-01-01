@@ -46,7 +46,7 @@
                 "required",
                 "in:2394010"
             ],
-            "sort": 85
+            "sort": 86
         },
         {
             "name": "RCON Port",
@@ -59,7 +59,7 @@
                 "required",
                 "numeric"
             ],
-            "sort": 87
+            "sort": 88
         },
         {
             "name": "REST API Port",
@@ -72,7 +72,7 @@
                 "required",
                 "numeric"
             ],
-            "sort": 88
+            "sort": 89
         },
         {
             "name": "Windows Install",
@@ -85,7 +85,7 @@
                 "required",
                 "in:1"
             ],
-            "sort": 86
+            "sort": 87
         },
         {
             "name": "[ Building ] Decay Rate",
@@ -98,7 +98,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 81
+            "sort": 82
         },
         {
             "name": "[ Building ] Global Block Limit",
@@ -112,7 +112,7 @@
                 "numeric",
                 "between:0,10000"
             ],
-            "sort": 82
+            "sort": 83
         },
         {
             "name": "[ Building ] Prevent Building Near POI",
@@ -125,7 +125,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 83
+            "sort": 84
         },
         {
             "name": "[ Building ] Show Block Owner",
@@ -138,7 +138,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 84
+            "sort": 85
         },
         {
             "name": "[ Building ] Structure Damage Received",
@@ -151,7 +151,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 80
+            "sort": 81
         },
         {
             "name": "[ Building ] Structure HP",
@@ -164,7 +164,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 79
+            "sort": 80
         },
         {
             "name": "[ Guild ] Base Auto Defense",
@@ -177,7 +177,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 75
+            "sort": 76
         },
         {
             "name": "[ Guild ] Guild Reset Hours",
@@ -190,7 +190,7 @@
                 "required",
                 "regex:/^\\d{1,3}\\.\\d{1,6}$/"
             ],
-            "sort": 77
+            "sort": 78
         },
         {
             "name": "[ Guild ] Max Bases per Guild",
@@ -204,7 +204,7 @@
                 "numeric",
                 "between:1,10"
             ],
-            "sort": 72
+            "sort": 73
         },
         {
             "name": "[ Guild ] Max Players",
@@ -218,7 +218,7 @@
                 "numeric",
                 "between:1,100"
             ],
-            "sort": 74
+            "sort": 75
         },
         {
             "name": "[ Guild ] Transfer Leader (Days)",
@@ -231,7 +231,7 @@
                 "required",
                 "regex:/^\\d{1,3}\\.\\d{1,6}$/"
             ],
-            "sort": 78
+            "sort": 79
         },
         {
             "name": "[ Guild ] Wipe Inactive Guilds",
@@ -244,7 +244,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 76
+            "sort": 77
         },
         {
             "name": "[ Guild ] Workers per Base",
@@ -258,7 +258,7 @@
                 "numeric",
                 "between:1,50"
             ],
-            "sort": 73
+            "sort": 74
         },
         {
             "name": "[ Pals ] Capture Rate",
@@ -271,7 +271,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 34
+            "sort": 35
         },
         {
             "name": "[ Pals ] Damage Dealt",
@@ -284,7 +284,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 36
+            "sort": 37
         },
         {
             "name": "[ Pals ] Damage Received",
@@ -297,7 +297,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 37
+            "sort": 38
         },
         {
             "name": "[ Pals ] Egg Hatch Time",
@@ -310,7 +310,7 @@
                 "required",
                 "regex:/^\\d{1,3}\\.\\d{1,6}$/"
             ],
-            "sort": 40
+            "sort": 41
         },
         {
             "name": "[ Pals ] HP Regen (Sleeping)",
@@ -323,7 +323,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 39
+            "sort": 40
         },
         {
             "name": "[ Pals ] HP Regen Rate",
@@ -336,7 +336,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 38
+            "sort": 39
         },
         {
             "name": "[ Pals ] Invasion Raids",
@@ -349,7 +349,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 42
+            "sort": 43
         },
         {
             "name": "[ Pals ] Map Bosses",
@@ -362,7 +362,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 41
+            "sort": 42
         },
         {
             "name": "[ Pals ] Pal Hunger",
@@ -375,7 +375,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 44
+            "sort": 45
         },
         {
             "name": "[ Pals ] Pal Stamina",
@@ -388,7 +388,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 45
+            "sort": 46
         },
         {
             "name": "[ Pals ] Permanent Death",
@@ -401,7 +401,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 46
+            "sort": 47
         },
         {
             "name": "[ Pals ] Spawn Amount",
@@ -414,7 +414,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 35
+            "sort": 36
         },
         {
             "name": "[ Pals ] Work Speed",
@@ -427,7 +427,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 43
+            "sort": 44
         },
         {
             "name": "[ Player ] Block Respawn Time",
@@ -440,7 +440,7 @@
                 "required",
                 "regex:/^\\d{1,3}\\.\\d{1,6}$/"
             ],
-            "sort": 56
+            "sort": 57
         },
         {
             "name": "[ Player ] Damage Dealt",
@@ -453,7 +453,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 47
+            "sort": 48
         },
         {
             "name": "[ Player ] Damage Received",
@@ -466,7 +466,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 48
+            "sort": 49
         },
         {
             "name": "[ Player ] Enhance Attack",
@@ -479,7 +479,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 62
+            "sort": 63
         },
         {
             "name": "[ Player ] Enhance HP",
@@ -492,7 +492,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 60
+            "sort": 61
         },
         {
             "name": "[ Player ] Enhance Stamina",
@@ -505,7 +505,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 63
+            "sort": 64
         },
         {
             "name": "[ Player ] Enhance Weight",
@@ -518,7 +518,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 61
+            "sort": 62
         },
         {
             "name": "[ Player ] Enhance Work Speed",
@@ -531,7 +531,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 64
+            "sort": 65
         },
         {
             "name": "[ Player ] Equipment Durability",
@@ -544,7 +544,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 54
+            "sort": 55
         },
         {
             "name": "[ Player ] Exist After Logout",
@@ -557,7 +557,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 55
+            "sort": 56
         },
         {
             "name": "[ Player ] HP Regen (Sleeping)",
@@ -570,7 +570,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 50
+            "sort": 51
         },
         {
             "name": "[ Player ] HP Regen Rate",
@@ -583,7 +583,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 49
+            "sort": 50
         },
         {
             "name": "[ Player ] Hardcore Mode",
@@ -596,7 +596,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 58
+            "sort": 59
         },
         {
             "name": "[ Player ] Manual Work Speed",
@@ -609,7 +609,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 53
+            "sort": 54
         },
         {
             "name": "[ Player ] Player Hunger",
@@ -622,7 +622,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 51
+            "sort": 52
         },
         {
             "name": "[ Player ] Player Stamina",
@@ -635,7 +635,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 52
+            "sort": 53
         },
         {
             "name": "[ Player ] Recreate in Hardcore",
@@ -648,7 +648,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 59
+            "sort": 60
         },
         {
             "name": "[ Player ] Respawn Penalty Scale",
@@ -661,7 +661,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 57
+            "sort": 58
         },
         {
             "name": "[ PvP ] Enable PvP",
@@ -674,7 +674,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 65
+            "sort": 66
         },
         {
             "name": "[ PvP ] Friendly Fire",
@@ -687,7 +687,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 66
+            "sort": 67
         },
         {
             "name": "[ PvP ] PvP Bonus Amount",
@@ -701,7 +701,7 @@
                 "numeric",
                 "between:0,100"
             ],
-            "sort": 71
+            "sort": 72
         },
         {
             "name": "[ PvP ] PvP Bonus Item ID",
@@ -716,7 +716,7 @@
                 "max:64",
                 "regex:/^[^,]*$/"
             ],
-            "sort": 70
+            "sort": 71
         },
         {
             "name": "[ PvP ] PvP Kill Bonus Drop",
@@ -729,7 +729,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 69
+            "sort": 70
         },
         {
             "name": "[ PvP ] PvP Server Tag",
@@ -742,7 +742,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 67
+            "sort": 68
         },
         {
             "name": "[ PvP ] Steal Enemy Drops",
@@ -755,7 +755,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 68
+            "sort": 69
         },
         {
             "name": "[ Server ] Admin Password",
@@ -769,7 +769,7 @@
                 "alpha_dash",
                 "between:4,30"
             ],
-            "sort": 8
+            "sort": 9
         },
         {
             "name": "[ Server ] Auto Save (Minutes)",
@@ -782,7 +782,7 @@
                 "required",
                 "regex:/^\\d{1,3}\\.\\d{1,6}$/"
             ],
-            "sort": 10
+            "sort": 11
         },
         {
             "name": "[ Server ] Description",
@@ -797,7 +797,7 @@
                 "max:128",
                 "regex:/^[^,]*$/"
             ],
-            "sort": 11
+            "sort": 12
         },
         {
             "name": "[ Server ] Max Players",
@@ -811,7 +811,7 @@
                 "numeric",
                 "between:1,100"
             ],
-            "sort": 9
+            "sort": 10
         },
         {
             "name": "[ Server ] Public IP",
@@ -824,7 +824,7 @@
                 "nullable",
                 "ip"
             ],
-            "sort": 12
+            "sort": 13
         },
         {
             "name": "[ Server ] Server Name",
@@ -868,7 +868,7 @@
                 "max:32",
                 "regex:/^(Steam|Xbox|PS5|Mac)(,(Steam|Xbox|PS5|Mac))*$/"
             ],
-            "sort": 89
+            "sort": 8
         },
         {
             "name": "[ Server ] Show Join/Leave Message",
@@ -881,7 +881,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 13
+            "sort": 14
         },
         {
             "name": "[ System ] Allow Client Mods",
@@ -961,7 +961,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 30
+            "sort": 31
         },
         {
             "name": "[ World ] Day Speed",
@@ -974,7 +974,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 21
+            "sort": 22
         },
         {
             "name": "[ World ] Death Penalty",
@@ -987,7 +987,7 @@
                 "required",
                 "in:None,Item,ItemAndEquipment,All"
             ],
-            "sort": 16
+            "sort": 17
         },
         {
             "name": "[ World ] Difficulty",
@@ -1000,7 +1000,7 @@
                 "required",
                 "in:None,Normal,Hard"
             ],
-            "sort": 14
+            "sort": 15
         },
         {
             "name": "[ World ] Drop Rate (Enemies)",
@@ -1013,7 +1013,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 20
+            "sort": 21
         },
         {
             "name": "[ World ] Drop Rate (Gathering)",
@@ -1026,7 +1026,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 17
+            "sort": 18
         },
         {
             "name": "[ World ] EXP Multiplier",
@@ -1039,7 +1039,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 15
+            "sort": 16
         },
         {
             "name": "[ World ] Enable Fast Travel",
@@ -1052,7 +1052,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 28
+            "sort": 29
         },
         {
             "name": "[ World ] Fast Travel Only to Bases",
@@ -1065,7 +1065,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 29
+            "sort": 30
         },
         {
             "name": "[ World ] Item Despawn (Hours)",
@@ -1078,7 +1078,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 24
+            "sort": 25
         },
         {
             "name": "[ World ] Item Rot Rate",
@@ -1091,7 +1091,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 26
+            "sort": 27
         },
         {
             "name": "[ World ] Item Weight Multiplier",
@@ -1104,7 +1104,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 25
+            "sort": 26
         },
         {
             "name": "[ World ] Max Dropped Items",
@@ -1118,7 +1118,7 @@
                 "numeric",
                 "between:100,10000"
             ],
-            "sort": 23
+            "sort": 24
         },
         {
             "name": "[ World ] Night Speed",
@@ -1131,7 +1131,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 22
+            "sort": 23
         },
         {
             "name": "[ World ] Randomize Pal Levels",
@@ -1144,7 +1144,7 @@
                 "required",
                 "in:True,False"
             ],
-            "sort": 33
+            "sort": 34
         },
         {
             "name": "[ World ] Randomizer Seed",
@@ -1159,7 +1159,7 @@
                 "max:32",
                 "regex:/^[^,]*$/"
             ],
-            "sort": 32
+            "sort": 33
         },
         {
             "name": "[ World ] Randomizer Type",
@@ -1172,7 +1172,7 @@
                 "required",
                 "in:None,Region,All"
             ],
-            "sort": 31
+            "sort": 32
         },
         {
             "name": "[ World ] Resource Health",
@@ -1185,7 +1185,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 18
+            "sort": 19
         },
         {
             "name": "[ World ] Resource Respawn Speed",
@@ -1198,7 +1198,7 @@
                 "required",
                 "regex:/^\\d{1,2}\\.\\d{1,6}$/"
             ],
-            "sort": 19
+            "sort": 20
         },
         {
             "name": "[ World ] Supply Drop Interval",
@@ -1212,7 +1212,7 @@
                 "numeric",
                 "between:10,1440"
             ],
-            "sort": 27
+            "sort": 28
         },
         {
             "name": "[ Performance ] Network Tick Rate",
@@ -1225,7 +1225,7 @@
                 "required",
                 "in:30,60"
             ],
-            "sort": 100
+            "sort": 101
         }
     ]
 }
